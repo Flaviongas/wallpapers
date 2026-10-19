@@ -49,3 +49,5 @@
 ![](./david_cameras.jpg)
 ![](./morse_SOS.png)
 ![](./artotzka.png)
+![](./salomon_deadlock.png)
+![](./volition_disco_elysium.png)
