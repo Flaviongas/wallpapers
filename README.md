@@ -52,3 +52,5 @@
 ![](./salomon_deadlock.png)
 ![](./volition_disco_elysium.png)
 ![](./hope?.png)
+![](./qabalah.png)
+![](./sans_paradox.jpeg)
