@@ -56,3 +56,6 @@
 ![](./sans_paradox.jpeg)
 ![](./lesbian_tlt.jpg)
 ![](./tardis_purple.jpg)
+![](./chakras.png)
+![](./GI_Robot.jpg)
+![](./GI_Robot_in_jail.png)
